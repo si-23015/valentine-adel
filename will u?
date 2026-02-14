@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #ff4e8a, #ff9ecf);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .container {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        max-width: 400px;
+    }
+
+    h1 {
+        color: #ff2e63;
+    }
+
+    p {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        position: relative;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin: 10px;
+    }
+
+    #yesBtn {
+        background-color: #ff2e63;
+        color: white;
+        position: relative;
+        z-index: 2;
+    }
+
+    #noBtn {
+        background-color: #ccc;
+        color: black;
+        position: relative;
+        z-index: 1;
+    }
+
+    .message {
+        font-size: 20px;
+        color: #ff2e63;
+        margin-top: 20px;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy Valentine’s Day 💖</h1>
+    <p>Ni Kadek Adelia Wardani Putri 🌸</p>
+    <p>Will you be my Valentine? 💌</p>
+
+    <div class="buttons">
+        <button id="yesBtn">YES 💘</button>
+        <button id="noBtn">NO 🙈</button>
+    </div>
+
+    <div class="message" id="loveMessage">
+        YAYYY 🥰❤️  
+        You just made my day the happiest ever!
+    </div>
+</div>
+
+<script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const message = document.getElementById("loveMessage");
+
+    let yesSize = 1;
+
+    noBtn.addEventListener("click", function() {
+        yesSize += 0.3;
+        yesBtn.style.transform = "scale(" + yesSize + ")";
+    });
+
+    yesBtn.addEventListener("click", function() {
+        message.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
